@@ -16,7 +16,7 @@ A sleek and modern Vpn website built with Vite.
 ## 🌐 Demo live
 
 you can visit web site by clicking link:
-https://lasles-vpn-black-five.vercel.app/
+https://lasles-vpn-vert-chi.vercel.app/
 
 ## 🎨 Design Credit
 Big thanks to [https://www.figma.com/@TreXAgency]
